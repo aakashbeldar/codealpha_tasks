@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CodeAlpha Simple E-commerce Store demo project" />
+  <title>ShopEase | CodeAlpha E-commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-strip">Free delivery on orders above ₹999 · Demo store for learning</div>
+  <header class="site-header">
+    <a class="brand" href="#" data-view="home"><span class="brand-mark">S</span> ShopEase<span class="brand-dot">.</span></a>
+    <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"></div>
+    <nav class="nav-actions">
+      <button class="nav-link" data-view="orders" id="ordersNav">My Orders</button>
+      <button class="cart-button" data-view="cart">Cart <span id="cartCount">0</span></button>
+      <button class="account-button" id="accountButton">Login</button>
+    </nav>
+  </header>
+  <main id="app">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT</p>
+        <h1>Find your next<br><span>favourite thing.</span></h1>
+        <p class="hero-sub">Thoughtful picks for your everyday life. Explore quality essentials at prices you'll love.</p>
+        <button class="primary-button" data-scroll-products>Explore collection <span>↗</span></button>
+        <div class="hero-note"><span class="note-icon">✓</span> Easy shopping · Secure demo checkout</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=85" alt="Featured sneakers">
+        <div class="floating-tag"><small>CURATED FOR YOU</small><strong>Everyday<br>essentials.</strong></div>
+        <div class="hero-spark">✳</div>
+      </div>
+    </section>
+    <section class="benefits">
+      <div><span>✦</span><p><b>Curated products</b><small>Picked for everyday use</small></p></div>
+      <div><span>↗</span><p><b>Simple checkout</b><small>Quick and easy ordering</small></p></div>
+      <div><span>♡</span><p><b>Made for you</b><small>Shop your daily favourites</small></p></div>
+    </section>
+    <section class="products-section" id="productsSection">
+      <div class="section-heading"><div><p class="eyebrow">SHOP THE COLLECTION</p><h2>Popular right now<span>.</span></h2></div><p class="muted" id="productCount">Loading products...</p></div>
+      <div class="filters" id="categoryFilters">
+        <button class="filter active" data-category="All">All products</button>
+        <button class="filter" data-category="Electronics">Electronics</button>
+        <button class="filter" data-category="Fashion">Fashion</button>
+        <button class="filter" data-category="Accessories">Accessories</button>
+        <button class="filter" data-category="Home">Home</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+    <footer><a class="brand" href="#"><span class="brand-mark">S</span> ShopEase<span class="brand-dot">.</span></a><p>Built as a CodeAlpha Full Stack Development learning project.</p><small>Demo payments only · No real money is collected</small></footer>
+  </main>
+  <div id="modalRoot"></div>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
